@@ -21,6 +21,8 @@ mv -f target/linux/amlogic/meson8b/config-6.6 target/linux/amlogic/meson8b/confi
 sed -i "s/KERNEL_PATCHVER:=6.6/KERNEL_PATCHVER:=6.12/" target/linux/amlogic/Makefile
 sed -i "/KERNEL_TESTING_PATCHVER/d" target/linux/amlogic/Makefile
 
+rm -rf target/linux/amlogic/patches-6.12/001-dts-s905d-fix-high-load.patch
+
 rm -rf package/feeds/kiddin9/*_QMI_WWAN
 
 
