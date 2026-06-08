@@ -23,6 +23,9 @@ sed -i "/KERNEL_TESTING_PATCHVER/d" target/linux/amlogic/Makefile
 
 rm -rf target/linux/amlogic/patches-6.12/001-dts-s905d-fix-high-load.patch
 
+mkdir -p target/linux/amlogic/files/arch/arm/boot/dts/amlogic
+mv -f target/linux/amlogic/files/arch/arm/boot/dts/meson8b-onecloud.dts target/linux/amlogic/files/arch/arm/boot/dts/amlogic/meson8b-onecloud.dts
+
 rm -rf package/feeds/kiddin9/*_QMI_WWAN
 
 
