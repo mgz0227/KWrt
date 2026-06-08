@@ -19,6 +19,7 @@ mv -f target/linux/amlogic/config-6.6 target/linux/amlogic/config-6.12
 mv -f target/linux/amlogic/meson8b/config-6.6 target/linux/amlogic/meson8b/config-6.12
 
 sed -i "s/KERNEL_PATCHVER:=6.6/KERNEL_PATCHVER:=6.12/" target/linux/amlogic/Makefile
+sed -i "/KERNEL_TESTING_PATCHVER/d" target/linux/amlogic/Makefile
 
 rm -rf package/feeds/kiddin9/*_QMI_WWAN
 
